@@ -1,0 +1,9 @@
+streamlit
+mtcnn
+keras-vggface
+keras-applications
+tensorflow
+opencv-python
+Pillow
+numpy
+scikit-learn
